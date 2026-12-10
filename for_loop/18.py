@@ -7,8 +7,14 @@ big= max(n,m)
 small = min(n,m)
 number =[]
 
-for i in range(small,big+1):
-    if i % 7 == 0:
-        number.append(i)
+# for i in range(small,big+1):
+#     if i % 7 == 0:
+#         number.append(i)
 
-print(number)        
+# print(number)        
+
+# ---------------------------------------------------------------------------------
+
+# using unpacking 
+
+print(*[i for i in range(small,big) if i%7 ==0 ])
