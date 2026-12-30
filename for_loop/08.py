@@ -6,6 +6,3 @@ for i in range(2,101):
               break
     else:
          print(f"{i} Number is prime")
-            
-
-       
